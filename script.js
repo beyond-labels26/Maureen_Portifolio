@@ -1,0 +1,1 @@
+console.log("Welcome to Maureen's Digital Portifolio");
