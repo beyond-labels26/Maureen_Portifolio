@@ -73,7 +73,7 @@ nav a:hover{color: #F5C542;}
 .journey{padding: 120px 8%;background: #081B33;}
 .journey-title{text-align: center;max-width: 800px;margin: auto;}
 .section-tag{color: #F5C542;letter-spacing: 4px;font-size: 14px;}
-.journey-title h2{font-family: Poppins;font-size: 45px;margin: 20px 0;}
+.journey-title h2{font-family: 'Poppins',sans-serif;font-size: 45px;margin: 20px 0;}
 .journey-title p{color: #CBD5E1;line-height: 1.8;}
 
 .timeline{position: relative;max-width: 900px;margin: 80px auto 0;}
@@ -82,7 +82,7 @@ nav a:hover{color: #F5C542;}
 .timeline-icon{width: 70px;height: 70px;background: #F5C542;border-radius: 50%;display: flex;align-items: center;justify-content: center;font-size: 30px;position: absolute;left: 50%;transform: translateX(-50%);z-index: 2;}
 .timeline-content{width: 42%;background: #061426;padding: 30px;border-radius: 20px;box-shadow: 0 10px 30px rgba(0,0,0,0.3);}
 .timeline-content span{color: #F5C542;font-size: 14px;letter-spacing: 2px;}
-.timeline-content h3{font-family: Poppins;font-size: 25px;margin: 15px 0;}
+.timeline-content h3{font-family: 'Poppins',sans-serif;font-size: 25px;margin: 15px 0;}
 .timeline-content p{color: #CBD5E1;line-height: 1.8;}
 
 .timeline-item:nth-child(even){flex-direction: row-reverse;}
@@ -106,7 +106,7 @@ nav a:hover{color: #F5C542;}
 .skills-title h2{font-family: 'Poppins',sans-serif;font-size: 42px;color: #F5C542;margin: 20px 0;}
 .skills-title p{color: #CBD5E1;line-height: 1.8;}
 .skills-container{display: grid;grid-template-columns: repeat(auto-fit,minmax(280px,1fr));gap: 30px;}
-.skill-card{background: #061426;padding: 30px;min-height: 220px;display: flex;flex-direction: column;justify-content: center;}
+.skill-card{background: #061426;padding: 30px;min-height: 220px;display: flex;flex-direction: column;justify-content: center;transition: 0.4s;}
 .skill-card:hover{transform: translateY(-10px);border-color: #6C63FF;box-shadow: 0 15px 30px rgba(108,99,255,0.25);}
 .skill-card h3{font-family: 'Poppins',sans-serif;color: #F5C542;margin-bottom: 15px;font-size: 24px;}
 .skill-card p{color: #CBD5E1;line-height: 1.8;}
@@ -129,7 +129,7 @@ nav a:hover{color: #F5C542;}
     .project-card h3{color: #F5C542;margin-bottom: 20px;font-size:24px;font-family: 'Poppins',sans-serif;}
     .project-card p{color: #CBD5E1;line-height:1.8;font-size:16px;}
 
-    @media(max-width:768px){.projects-title h2{font-size:34px;}.projects-container{grid-template-columns:1fr;}}
+    @media(max-width:768px){.projects-title h2{font-size:34px;}.projects-container{grid-template-columns:1fr;}.project-card:last-child{grid-column: auto;max-width: 100%;}}
 
     .vision{background: #081B33;padding: 120px 8%;margin-top: 50px;}
     .vision-title{text-align: center;max-width: 800px;margin: 0 auto 60px;}
