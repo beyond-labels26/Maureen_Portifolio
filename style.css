@@ -173,3 +173,5 @@ nav a:hover{color: #F5C542;}
 
     @media(max-width:768px){.footer-links{display: flex;flex-direction: column;gap:15px}}
     
+    @media(max-width:768px){.loader h1{font-size: 42px;letter-spacing: 5px;text-align: center;line-height: 1.2;}
+.loader p{font-size: 16px;text-align: center;padding: 0 20px;}}
