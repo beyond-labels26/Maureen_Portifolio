@@ -141,7 +141,7 @@ nav a:hover{color: #F5C542;}
     .vision-card h3{font-family: 'Poppins' ,sans-serif;color: #F5C542;font-size: 24px;margin-bottom: 20px;}
     .vision-card p{color: #CBD5E1;line-height: 1.8;font-size: 16px;}
 
-    @media(max-width:900px){.vision-title h2{font-size: 34px;}.vision-container{grid-template-columns: 1fr;}}
+    @media(max-width:900px){.vision-title h2{font-size: 34px;}.vision-container{grid-template-columns: 1fr;}.project-card:last-child{grid-column: auto;max-width: 100%;}}
 
      .video{background: #061426;padding: 120px 8%;}
     .video-title{text-align: center;max-width: 800px;margin: 0 auto 60px;}
@@ -173,5 +173,11 @@ nav a:hover{color: #F5C542;}
 
     @media(max-width:768px){.footer-links{display: flex;flex-direction: column;gap:15px}}
     
-    @media(max-width:768px){.loader h1{font-size: 42px;letter-spacing: 5px;text-align: center;line-height: 1.2;}
-.loader p{font-size: 16px;text-align: center;padding: 0 20px;}}
+    #topBtn{display: none;position: fixed;bottom: 30px;right: 30px;background: #F5C542;color: #081B33;border: none;border-radius: 50%;width: 45px;height: 45px;font-size: 22px;cursor: pointer;}
+    #topBtn:hover{background: #6C63FF;color: white;}
+
+    #welcomeMessage{position: fixed;bottom: 30px;left: 30px;background: #061426;color: #F5C542;padding: 15px 20px;border-radius: 10px;border: 1px solid #F5C542;z-index: 1000;}
+
+    #dreamBtn{background: #6C63FF;color: white;border: none;padding: 12px 20px;border-radius: 20px;cursor: pointer;margin-top: 15px; }
+    #dreamBtn:hover{background: #F5C542;color: #081B33;}
+    #dreamMessage{color: #CBD5E1;margin-top: 15px;}
