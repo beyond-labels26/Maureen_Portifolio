@@ -25,7 +25,6 @@ body{
 }
 
 .loader h1{font-family: 'Poppins';font-size: 80px;color: #F5C542;letter-spacing: 15px;}
-
 .loader p{color: #CBD5E1;margin-top: 20px;}
 
 @keyframes hideLoader{0%{opacity: 1;}
@@ -33,9 +32,10 @@ body{
 85%{opacity: 1;}
 
 100%{opacity: 0;visibility: hidden;}}
+
 @media (max-width: 768px){
-.loader h1{font-size:42px;letter-spacing:5px;text-align:center;line-height:1.2;}
-.loader p{font-size:16px;text-align:center;padding: 0 20px;}}
+.loader h1{font-size: 42px;letter-spacing: 5px;text-align: center;line-height: 1.2;}
+.loader p{font-size: 16px;text-align: center;padding: 0 20px;}}
 
 header{position: absolute;top: 0;left: 0;width: 100%;background: rgba(8,27,51,.9);backdrop-filter: blur(10px);z-index: 999;}
 
